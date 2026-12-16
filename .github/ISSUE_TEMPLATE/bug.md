@@ -5,8 +5,13 @@ labels: type:bug
 ---
 
 ## What happened
+
 ## What I expected
+
 ## Steps to reproduce
-1. 
+
+1.
+
 ## Environment
+
 Browser, device, screen size
