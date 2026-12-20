@@ -12,7 +12,7 @@ Closes #
 
 ## Checklist
 
-- [ ] `npm run lint` and `npx tsc --noEmit` pass
+- [ ] `npm run lint` and `npx tsc -b` pass
 - [ ] Tests added or updated where it makes sense
 - [ ] Works on mobile width and with keyboard only
 - [ ] Light and dark theme checked
