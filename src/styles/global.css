@@ -1,0 +1,93 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  margin: 0;
+  color: var(--text);
+  background: var(--bg);
+  font: 400 17px/1.6 var(--font-body);
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  font-family: var(--font-display);
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  border-radius: 6px;
+  outline-offset: 3px;
+  outline: 2px solid var(--accent);
+}
+
+/* Shared layout and component classes */
+.wrap {
+  margin: 0 auto;
+  padding: 0 20px;
+  max-width: 1100px;
+}
+
+.card {
+  padding: var(--space-3);
+  background: var(--surface);
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+}
+
+.grid {
+  display: grid;
+  gap: var(--space-2);
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.chips {
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+}
+
+.chips li {
+  font-size: 15px;
+  padding: 4px 14px;
+  border-radius: 99px;
+  background: var(--surface-2);
+}
+
+.btn {
+  font-weight: 500;
+  padding: 12px 20px;
+  border-radius: 14px;
+  text-decoration: none;
+  display: inline-block;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+}
+
+.btn-primary {
+  color: var(--on-accent);
+  background: var(--accent);
+  border-color: var(--accent);
+}
