@@ -1,0 +1,35 @@
+:root {
+  --bg: #10121c;
+  --surface: #181b2a;
+  --surface-2: #222741;
+  --text: #eef0fa;
+  --muted: #a4abc6;
+  --line: #2b3050;
+  --accent: #9aa6ff;
+  --on-accent: #10121c;
+
+  --radius: 20px;
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 40px;
+  --space-5: 72px;
+
+  --font-body: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color-scheme: light;
+
+    --bg: #ebeef8;
+    --surface: #ffffff;
+    --surface-2: #e3e7fb;
+    --text: #12152a;
+    --muted: #555d7c;
+    --line: #d4d9ec;
+    --accent: #4457f5;
+    --on-accent: #ffffff;
+  }
+}
