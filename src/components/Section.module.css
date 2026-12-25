@@ -1,0 +1,8 @@
+.section {
+  padding-top: var(--space-5);
+}
+
+.section h2 {
+  font-size: clamp(32px, 5vw, 52px);
+  margin-bottom: var(--space-3);
+}
