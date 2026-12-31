@@ -1,4 +1,5 @@
 import Nav from './components/Nav';
+import Hero from './components/Hero';
 import Section from './components/Section';
 
 function App() {
@@ -6,9 +7,7 @@ function App() {
     <>
       <Nav />
       <main>
-        <header className="wrap" id="top">
-          <h1>Hero coming next</h1>
-        </header>
+        <Hero />
         <Section id="skills" title="Skills">
           <p>Comming soon</p>
         </Section>
