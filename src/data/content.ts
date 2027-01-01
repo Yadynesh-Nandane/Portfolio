@@ -35,7 +35,15 @@ export const skills: Record<string, string[]> = {
   Frontend: ['React', 'JavaScript', 'HTML & CSS'],
   Backedn: ['Node.js', 'Express', 'Python', 'REST APIs'],
   Database: ['MongoDB'],
-  Cloud: ['AWS Lambda', 'API Gateway', 'Amazon Connect', 'CloudFormation', 'Amazon Lex', 'AWS S3', 'AWS DynamoDB'],
+  Cloud: [
+    'AWS Lambda',
+    'API Gateway',
+    'Amazon Connect',
+    'CloudFormation',
+    'Amazon Lex',
+    'AWS S3',
+    'AWS DynamoDB',
+  ],
   Tools: ['Git', 'GitHub', 'Vercel'],
 };
 
