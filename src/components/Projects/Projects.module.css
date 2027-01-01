@@ -1,0 +1,45 @@
+.list {
+  display: grid;
+  gap: var(--space-2);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+}
+
+.period {
+  font-size: 15px;
+  color: var(--muted);
+  margin: 0 0 var(--space-1);
+}
+
+.title {
+  font-size: 24px;
+  margin-bottom: var(--space-2);
+}
+
+.details {
+  margin: 0 0 var(--space-2);
+}
+
+.details dt {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--muted);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-top: var(--space-1);
+}
+
+.details dd {
+  margin: 2px 0 0;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin: var(--space-2) 0 0;
+}
+
+.note {
+  font-size: 15px;
+  color: var(--muted);
+}
