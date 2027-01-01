@@ -1,6 +1,7 @@
 import Nav from './components/Nav';
 import Hero from './components/Hero';
 import Section from './components/Section';
+import Skills from './components/Skills/Skills';
 
 function App() {
   return (
@@ -8,9 +9,7 @@ function App() {
       <Nav />
       <main>
         <Hero />
-        <Section id="skills" title="Skills">
-          <p>Comming soon</p>
-        </Section>
+        <Skills />
         <Section id="projects" title="Projects">
           <p>Comming soon</p>
         </Section>
